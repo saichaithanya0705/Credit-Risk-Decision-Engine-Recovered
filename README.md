@@ -38,8 +38,8 @@ summaries explaining the decision.
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/rainerrodrigues/Credit-Risk-Decision-Engine.git
-cd Credit-Risk-Decision-Engine
+git clone https://github.com/saichaithanya0705/Credit-Risk-Decision-Engine-Recovered.git
+cd Credit-Risk-Decision-Engine-Recovered
 ```
 
 ### 2. Set up environment variables
